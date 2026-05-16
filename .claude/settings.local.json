@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(Get-ChildItem \"C:\\\\Program Files\" -Directory | Where-Object { $_.Name -match \"java|jdk|jre\" -or $_.Name -match \"Eclipse|Adoptium|Corretto|Zulu|Microsoft\" } | Select-Object FullName)"
+    ]
+  }
+}
